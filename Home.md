@@ -5,7 +5,7 @@ _Enlem ve Boylam Bilgileri ile Türkiye'nin illeri ve ilçeleri CSV formatında:
 https://github.com/mustafaasiroglu/sampledata/blob/master/turkeygeodata.csv
 
 
-![](https://github.com/mustafaasiroglu/sampledata/blob/master/Screenshot_2.jpg?raw=true)
+![](https://github.com/mustafaasiroglu/sampledata/blob/master/geodatapreview.jpg)
 
 
 
